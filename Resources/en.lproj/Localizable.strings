@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>controls.both</key>
+	<string>D-pad and number pad</string>
+	<key>controls.dpad</key>
+	<string>D-pad only</string>
+	<key>controls.numbers</key>
+	<string>Number pad only</string>
+	<key>game.left_soft_key</key>
+	<string>Left soft key</string>
+	<key>game.pause</key>
+	<string>Pause</string>
+	<key>game.resume</key>
+	<string>Resume</string>
+	<key>game.right_soft_key</key>
+	<string>Right soft key</string>
+	<key>library.apps_in_jar</key>
+	<string>Apps in this JAR</string>
+	<key>library.demo_detail</key>
+	<string>Display, controls, sound, and saves</string>
+	<key>library.empty</key>
+	<string>Open a JAR in Emulu or add it using File Sharing.</string>
+	<key>library.import</key>
+	<string>Import</string>
+	<key>library.import_failed</key>
+	<string>Import Failed</string>
+	<key>library.import_instructions</key>
+	<string>Choose “Open in Emulu” in your file manager, or copy your JAR to the folder below and refresh the library. If the game needs a JAD, put it next to the JAR.
+
+%@</string>
+	<key>library.invalid_import</key>
+	<string>Emulu supports local JAR and JAD files.</string>
+	<key>library.problem_archive</key>
+	<string>Could not open the JAR.</string>
+	<key>library.problem_file</key>
+	<string>The file is unavailable or larger than 64 MB.</string>
+	<key>library.problem_midlet</key>
+	<string>The JAR and its matching JAD do not identify a MIDlet with an available class.</string>
+	<key>library.refresh</key>
+	<string>Refresh Library</string>
+	<key>library.title</key>
+	<string>Library</string>
+	<key>logs.console_empty</key>
+	<string>The console is empty.</string>
+	<key>logs.details</key>
+	<string>Run Log</string>
+	<key>logs.empty</key>
+	<string>No logs yet</string>
+	<key>logs.file_unavailable</key>
+	<string>The file is unavailable.</string>
+	<key>logs.interrupted_reason</key>
+	<string>Emulu closed before it saved the result. The output captured before it closed is shown below.</string>
+	<key>logs.result_save_failed</key>
+	<string>Could not save the run result.</string>
+	<key>logs.run_info</key>
+	<string>
+JAR  %@
+MIDlet  %@
+Display  %@
+</string>
+	<key>logs.start_error</key>
+	<string>Launch Error</string>
+	<key>logs.status_failed</key>
+	<string>Error</string>
+	<key>logs.status_finished</key>
+	<string>Finished</string>
+	<key>logs.status_interrupted</key>
+	<string>Interrupted</string>
+	<key>logs.status_running</key>
+	<string>Running</string>
+	<key>logs.title</key>
+	<string>Logs</string>
+	<key>logs.write_error_format</key>
+	<string>
+Log write error  %@
+</string>
+	<key>resolution.custom_option</key>
+	<string>Custom resolution…</string>
+	<key>resolution.custom_title</key>
+	<string>Custom Resolution</string>
+	<key>resolution.height</key>
+	<string>Height</string>
+	<key>resolution.save</key>
+	<string>Save</string>
+	<key>resolution.validation</key>
+	<string>Enter a whole number from %d to %d pixels for each dimension.</string>
+	<key>resolution.width</key>
+	<string>Width</string>
+	<key>suite.controls</key>
+	<string>Controls</string>
+	<key>suite.last_run</key>
+	<string>Last run  ·  %@</string>
+	<key>suite.launch</key>
+	<string>Launch</string>
+	<key>suite.resolution</key>
+	<string>Resolution</string>
+	<key>suite.settings</key>
+	<string>Settings</string>
+	<key>text.copied</key>
+	<string>Copied</string>
+	<key>text.copy</key>
+	<string>Copy</string>
+	<key>vm.busy</key>
+	<string>Wait for the previous game to close.</string>
+	<key>vm.classlib_unavailable</key>
+	<string>The built-in Java ME library is unavailable.</string>
+	<key>vm.error_format</key>
+	<string>Virtual machine error.
+
+%@</string>
+	<key>vm.generic_error</key>
+	<string>The virtual machine stopped the game due to an error.</string>
+	<key>vm.screen_memory</key>
+	<string>There is not enough memory for the game display.</string>
+</dict>
+</plist>

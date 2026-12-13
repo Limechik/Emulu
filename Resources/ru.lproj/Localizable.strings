@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>controls.both</key>
+	<string>Крестовина и цифры</string>
+	<key>controls.dpad</key>
+	<string>Только крестовина</string>
+	<key>controls.numbers</key>
+	<string>Только цифры</string>
+	<key>game.left_soft_key</key>
+	<string>Левая софт-клавиша</string>
+	<key>game.pause</key>
+	<string>Пауза</string>
+	<key>game.resume</key>
+	<string>Продолжить</string>
+	<key>game.right_soft_key</key>
+	<string>Правая софт-клавиша</string>
+	<key>library.apps_in_jar</key>
+	<string>Приложения в JAR</string>
+	<key>library.demo_detail</key>
+	<string>Экран, управление, звук и сохранения</string>
+	<key>library.empty</key>
+	<string>Откройте JAR в Emulu или добавьте его через общий доступ к файлам.</string>
+	<key>library.import</key>
+	<string>Импорт</string>
+	<key>library.import_failed</key>
+	<string>Импорт не удался</string>
+	<key>library.import_instructions</key>
+	<string>Выберите «Открыть в Emulu» в файловом менеджере или скопируйте JAR в указанную папку и обновите список. Если игре нужен JAD, положите его рядом с JAR.
+
+%@</string>
+	<key>library.invalid_import</key>
+	<string>Поддерживаются локальные файлы JAR и JAD.</string>
+	<key>library.problem_archive</key>
+	<string>Не удалось открыть JAR.</string>
+	<key>library.problem_file</key>
+	<string>Файл недоступен или больше 64 МБ.</string>
+	<key>library.problem_midlet</key>
+	<string>В JAR и парном JAD нет MIDlet с доступным классом.</string>
+	<key>library.refresh</key>
+	<string>Обновить библиотеку</string>
+	<key>library.title</key>
+	<string>Библиотека</string>
+	<key>logs.console_empty</key>
+	<string>Консоль пуста.</string>
+	<key>logs.details</key>
+	<string>Журнал запуска</string>
+	<key>logs.empty</key>
+	<string>Журналов пока нет</string>
+	<key>logs.file_unavailable</key>
+	<string>Файл недоступен.</string>
+	<key>logs.interrupted_reason</key>
+	<string>Процесс Emulu завершился до записи результата. Ниже сохранён вывод до прерывания.</string>
+	<key>logs.result_save_failed</key>
+	<string>Не удалось сохранить результат запуска.</string>
+	<key>logs.run_info</key>
+	<string>
+JAR  %@
+MIDlet  %@
+Экран  %@
+</string>
+	<key>logs.start_error</key>
+	<string>Ошибка запуска</string>
+	<key>logs.status_failed</key>
+	<string>Ошибка</string>
+	<key>logs.status_finished</key>
+	<string>Завершено</string>
+	<key>logs.status_interrupted</key>
+	<string>Прервано</string>
+	<key>logs.status_running</key>
+	<string>Выполняется</string>
+	<key>logs.title</key>
+	<string>Журналы</string>
+	<key>logs.write_error_format</key>
+	<string>
+Ошибка записи журнала  %@
+</string>
+	<key>resolution.custom_option</key>
+	<string>Своё разрешение…</string>
+	<key>resolution.custom_title</key>
+	<string>Своё разрешение</string>
+	<key>resolution.height</key>
+	<string>Высота</string>
+	<key>resolution.save</key>
+	<string>Сохранить</string>
+	<key>resolution.validation</key>
+	<string>Для ширины и высоты введите целые числа от %d до %d пикселей.</string>
+	<key>resolution.width</key>
+	<string>Ширина</string>
+	<key>suite.controls</key>
+	<string>Управление</string>
+	<key>suite.last_run</key>
+	<string>Последний запуск  ·  %@</string>
+	<key>suite.launch</key>
+	<string>Запустить</string>
+	<key>suite.resolution</key>
+	<string>Разрешение</string>
+	<key>suite.settings</key>
+	<string>Настройки</string>
+	<key>text.copied</key>
+	<string>Скопировано</string>
+	<key>text.copy</key>
+	<string>Копировать</string>
+	<key>vm.busy</key>
+	<string>Дождитесь завершения предыдущей игры.</string>
+	<key>vm.classlib_unavailable</key>
+	<string>Встроенная библиотека Java ME недоступна.</string>
+	<key>vm.error_format</key>
+	<string>Ошибка виртуальной машины.
+
+%@</string>
+	<key>vm.generic_error</key>
+	<string>Виртуальная машина завершила игру с ошибкой.</string>
+	<key>vm.screen_memory</key>
+	<string>Недостаточно памяти для экрана игры.</string>
+</dict>
+</plist>

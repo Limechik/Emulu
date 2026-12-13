@@ -1,0 +1,9 @@
+Package: com.lime.emulu
+Name: Emulu
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Native Java ME emulator for iOS 4.3 and later (ARMv7).
+Maintainer: Emulu
+Author: Emulu
+Section: Games
+Depends: firmware (>= 4.3)

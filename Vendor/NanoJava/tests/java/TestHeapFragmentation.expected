@@ -1,0 +1,2 @@
+large allocation fits after GC
+large resource loads after temporary allocations
